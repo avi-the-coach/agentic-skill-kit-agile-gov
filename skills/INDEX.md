@@ -97,6 +97,15 @@ Open a skill's `SKILL.md` only after identifying it here as relevant.
 - **Tags:** `work-management`, `weekly-reporting`, `status`
 - **Relevant roles:** Senior Agentic Assistant, Account Manager, Agile Coach, Consultant, Team Lead
 
+### Curiosity Feed
+
+- **Path:** `skills/curiosity-feed/SKILL.md`
+- **Purpose:** Source-grounded personal discovery with optional feedback and evolving private instructions.
+- **Use when:** Feed, curiosity feed, browsing, next edition, discovery, feedback or deep dive.
+- **Routing:** If a verified private workspace has `personal/curiosity-feed/SKILL.md`, use that complete copy first; otherwise bootstrap from public skill with authorization.
+- **Primary artifact:** Interactive or plain-text feed and durable private state.
+- **Tags:** `personal`, `discovery`, `evolving-skill`
+
 ## Role entry points
 
 Roles are perspectives over reusable skills, not skills or separate data stores.
