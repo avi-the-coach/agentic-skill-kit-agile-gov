@@ -1,6 +1,6 @@
 ---
 name: curiosity-feed
-version: 1.3.0
+version: 1.4.0
 status: draft
 ---
 # Curiosity Feed
@@ -26,6 +26,8 @@ Default six numbered posts in user's language. Offer independent optional Read /
 5. Avoid repeated stories using history; present concise engaging posts with source, optional relevant visuals/media, and deep-dive options.
 6. Persist edition, received feedback and evidence-based learning privately; verify remote writes. If persistence fails, disclose and retry from current remote state. Use stable edition/post IDs and feedback event IDs.
 7. Recompute descriptive analytics from private history and feedback; record temporal usage events only with explicit opt-in and available timestamps. Evolve personal instructions under evolution.md. No background activity unless separately requested and supported.
+## Platform selection
+Read capabilities.md and the selected adapter before rendering. Core curation, consent, feedback semantics and persistence remain authoritative. Adapters cannot override them. Use a single portable edition and feedback contract across environments; select by verified capabilities, not model name. Fall back to generic text when necessary.
 ## 8. Output
 Interactive or plain-text feed plus durable private history/profile; optional Markdown/JSON export. Use native UI when available, never require a particular platform.
 ## 9. Quality checks
